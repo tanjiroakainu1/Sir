@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Price Verification Tool</title>
+
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 30px 55px;
+            background-color: white;
+        }
+
+
+        .container {
+            max-width: 800px;
+        }
+
+
+        .project-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #222;
+            margin-bottom: 25px;
+        }
+
+
+        h1 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 40px;
+            letter-spacing: 1px;
+            margin: 0 0 25px 0;
+        }
+
+
+        .product-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 8px;
+        }
+
+
+        label {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 20px;
+        }
+
+
+        select {
+            font-size: 16px;
+            padding: 3px 5px;
+            min-width: 185px;
+        }
+
+
+        button {
+            font-size: 16px;
+            padding: 4px 10px;
+            cursor: pointer;
+            margin-bottom: 15px;
+        }
+
+
+        #priceDisplay {
+            font-size: 20px;
+            font-weight: bold;
+            font-family: Georgia, "Times New Roman", serif;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <div class="container">
+
+
+        <!-- PROJECT TITLE -->
+
+        <div class="project-title">
+            Project Assignment: Price Verification Tool
+        </div>
+
+
+        <!-- MAIN TITLE -->
+
+        <h1>
+            PRICE VERIFICATION
+        </h1>
+
+
+        <!-- PRODUCT SELECT -->
+
+        <div class="product-row">
+
+            <label for="productSelect">
+                PRODUCT NAME
+            </label>
+
+
+            <select id="productSelect">
+
+                <option value="">
+                    SELECT PRODUCT
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- GET PRICE BUTTON -->
+
+        <button id="getPriceBtn">
+            GET PRICE
+        </button>
+
+
+        <!-- PRICE DISPLAY -->
+
+        <p id="priceDisplay">
+            Price : P 0.00
+        </p>
+
+
+    </div>
+
+
+    <!-- ======================================
+         AXIOS CDN
+         MUST COME BEFORE script.js
+         ====================================== -->
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+
+    <!-- ======================================
+         CUSTOM JAVASCRIPT
+         ====================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
